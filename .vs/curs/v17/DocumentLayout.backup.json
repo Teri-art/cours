@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Katy\\Desktop\\Projject\\curs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E426632-2C75-448B-A0FA-7E5E17BA9286}|curs\\curs.vcxproj|C:\\Users\\Katy\\Desktop\\Projject\\curs\\curs\\curs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2E426632-2C75-448B-A0FA-7E5E17BA9286}|curs\\curs.vcxproj|solutionrelative:curs\\curs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "curs.cpp",
+              "DocumentMoniker": "C:\\Users\\Katy\\Desktop\\Projject\\curs\\curs\\curs.cpp",
+              "RelativeDocumentMoniker": "curs\\curs.cpp",
+              "ToolTip": "C:\\Users\\Katy\\Desktop\\Projject\\curs\\curs\\curs.cpp*",
+              "RelativeToolTip": "curs\\curs.cpp*",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAJAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-18T14:26:19.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
